@@ -30,6 +30,9 @@ Pod::Spec.new do |s|
 
   # AppMonitor iOS SDK - from private spec repo
   s.dependency "AppMonitor", "2.0.2"
+  # Request signing that AppMonitor uses. Pinned here so apps get the deviceKey renewal fix (0.0.2)
+  # without waiting for an AppMonitor release that requires it.
+  s.dependency "DeviceAttest", "~> 0.0.2"
 
   # Use install_modules_dependencies if available (provided by react_native_pods.rb via Podfile)
   if defined?(install_modules_dependencies)
