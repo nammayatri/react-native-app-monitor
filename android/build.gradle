@@ -78,5 +78,5 @@ dependencies {
   // AppMonitor Android SDK
   implementation("com.movingtech:appmonitor:2.0.2@aar")
   // Request signing that AppMonitor uses. "@aar" skips transitive dependencies, so it is listed here.
-  implementation("com.movingtech:device-attest:0.0.1@aar")
+  implementation("com.movingtech:device-attest:0.0.2@aar")
 }
